@@ -22,9 +22,5 @@ If you are developing a production application, we recommend using TypeScript wi
 An AI-powered chatbot that answers FAQs using NLP techniques.
 
 ## 🚀 Live Demo
-[View it here](https://codealpha-faqchatbot-react.vercel.app)
+[View it here](https://code-alpha-faq-chatbot-react.vercel.app)
 
-## 🛠️ Setup
-1. Clone the repo
-2. Run `npm install`
-3. Start with `npm run dev`
